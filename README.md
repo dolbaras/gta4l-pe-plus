@@ -8,6 +8,8 @@
 
 Всё для сборки PixelExperience Plus 11 (Android 11) для Galaxy Tab A7 10.4: **SM-T505** (LTE, gta4l) и **SM-T500** (Wi-Fi, gta4lwifi). Репозитории устройства те же, что у [LineageOS 18.1](https://github.com/dolbaras/gta4l-los18.1), только деревья устройств берутся из ветки `eleven-plus`.
 
+**Статус:** проект завершён, выпуск 2026-12-18 — финальный. Исходники и инструкции остаются открытыми.
+
 ### Сборка
 ```bash
 git clone https://github.com/dolbaras/gta4l-pe-plus
@@ -48,6 +50,8 @@ mka bacon
 ## English
 
 Everything to build PixelExperience Plus 11 (Android 11) for the Galaxy Tab A7 10.4: **SM-T505** (LTE, gta4l) and **SM-T500** (Wi-Fi, gta4lwifi). The device repositories are the ones [LineageOS 18.1](https://github.com/dolbaras/gta4l-los18.1) uses; only the device trees come from the `eleven-plus` branch.
+
+**Status:** the project is finished; the 2026-12-18 release is the final one. Sources and instructions stay available.
 
 ### Build
 ```bash
