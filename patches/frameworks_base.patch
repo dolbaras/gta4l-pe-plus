@@ -94,6 +94,19 @@ index d342e3db..3159d9a6 100644
      private static void setPropValue(String key, Object value){
          try {
              if (DEBUG){
+diff --git a/core/res/AndroidManifest.xml b/core/res/AndroidManifest.xml
+index 632e8508..9167de30 100644
+--- a/core/res/AndroidManifest.xml
++++ b/core/res/AndroidManifest.xml
+@@ -315,6 +315,8 @@
+     <protected-broadcast android:name="android.net.nsd.STATE_CHANGED" />
+ 
+     <protected-broadcast android:name="android.nfc.action.ADAPTER_STATE_CHANGED" />
++    <!-- Dolby daxservice (persistent) sends it; unprotected it logs a WTF in system_server. -->
++    <protected-broadcast android:name="com.dolby.intent.action.DAP_PARAMS_UPDATE" />
+     <protected-broadcast android:name="android.nfc.action.PREFERRED_PAYMENT_CHANGED" />
+     <protected-broadcast android:name="android.nfc.action.TRANSACTION_DETECTED" />
+     <protected-broadcast android:name="com.android.nfc.action.LLCP_UP" />
 diff --git a/keystore/java/android/security/keystore/AndroidKeyStoreSpi.java b/keystore/java/android/security/keystore/AndroidKeyStoreSpi.java
 index 51c42520..22e71b03 100644
 --- a/keystore/java/android/security/keystore/AndroidKeyStoreSpi.java
